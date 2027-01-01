@@ -67,8 +67,11 @@ final class ObjectReflector
 
             $declaringClass = substr($name, 1, $separator - 1);
             $propertyName   = substr($name, $separator + 1);
+            $unmangledName  = $propertyName;
 
-            $unmangledName = $declaringClass === $className ? $propertyName : $declaringClass . '::' . $propertyName;
+            if ($declaringClass !== $className) {
+                $unmangledName = $declaringClass . '::' . $propertyName;
+            }
 
             $cachedNames[$name]      = $unmangledName;
             self::$names[$className] = $cachedNames;
