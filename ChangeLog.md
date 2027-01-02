@@ -2,6 +2,12 @@
 
 All notable changes to `sebastianbergmann/object-reflector` are documented in this file using the [Keep a CHANGELOG](http://keepachangelog.com/) principles.
 
+## [7.0.0] - 2027-02-05
+
+### Removed
+
+* This component is no longer supported on PHP 8.4
+
 ## [6.1.0] - 2026-08-13
 
 ### Changed
@@ -91,6 +97,7 @@ All notable changes to `sebastianbergmann/object-reflector` are documented in th
 
 * Initial release
 
+[7.0.0]: https://github.com/sebastianbergmann/object-reflector/compare/6.1...main
 [6.1.0]: https://github.com/sebastianbergmann/object-reflector/compare/6.0.0...6.1.0
 [6.0.0]: https://github.com/sebastianbergmann/object-reflector/compare/5.0...6.0.0
 [5.0.0]: https://github.com/sebastianbergmann/object-reflector/compare/4.0...5.0.0
